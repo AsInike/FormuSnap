@@ -1,0 +1,244 @@
+{
+  "formulas": [
+    {
+      "id": "math_1",
+      "category": "Math",
+      "name": "Quadratic Formula",
+      "formula": "x = (-b ± √(b² - 4ac)) / 2a",
+      "description": "The quadratic formula solves ax² + bx + c = 0 for x. It finds the roots of any quadratic equation.",
+      "example": "For 2x² + 3x + 1 = 0: a=2, b=3, c=1, so x = (-3 ± √(9-8))/4 = (-3 ± 1)/4"
+    },
+    {
+      "id": "math_2",
+      "category": "Math",
+      "name": "Pythagorean Theorem",
+      "formula": "a² + b² = c²",
+      "description": "In a right triangle, the square of the hypotenuse equals the sum of squares of the other two sides.",
+      "example": "For a 3-4-5 triangle: 3² + 4² = 9 + 16 = 25 = 5²"
+    },
+    {
+      "id": "math_3",
+      "category": "Math",
+      "name": "Area of Circle",
+      "formula": "A = πr²",
+      "description": "The area of a circle is pi times the square of its radius.",
+      "example": "For radius 5 cm: A = π × 5² = 25π ≈ 78.54 cm²"
+    },
+    {
+      "id": "math_4",
+      "category": "Math",
+      "name": "Circumference of Circle",
+      "formula": "C = 2πr or C = πd",
+      "description": "The circumference (perimeter) of a circle is 2π times the radius or π times the diameter.",
+      "example": "For radius 5 cm: C = 2π × 5 = 10π ≈ 31.42 cm"
+    },
+    {
+      "id": "math_5",
+      "category": "Math",
+      "name": "Distance Formula",
+      "formula": "d = √((x₂-x₁)² + (y₂-y₁)²)",
+      "description": "Calculates the distance between two points in a coordinate plane.",
+      "example": "Distance between (0,0) and (3,4): d = √(9+16) = √25 = 5"
+    },
+    {
+      "id": "math_6",
+      "category": "Math",
+      "name": "Slope Formula",
+      "formula": "m = (y₂ - y₁) / (x₂ - x₁)",
+      "description": "Calculates the slope (steepness) of a line between two points.",
+      "example": "Slope between (0,0) and (2,4): m = 4/2 = 2"
+    },
+    {
+      "id": "math_7",
+      "category": "Math",
+      "name": "Midpoint Formula",
+      "formula": "M = ((x₁+x₂)/2, (y₁+y₂)/2)",
+      "description": "Finds the midpoint between two points on a coordinate plane.",
+      "example": "Midpoint of (0,0) and (4,6): M = (2, 3)"
+    },
+    {
+      "id": "math_8",
+      "category": "Math",
+      "name": "Volume of Sphere",
+      "formula": "V = (4/3)πr³",
+      "description": "The volume of a sphere is four-thirds pi times the cube of its radius.",
+      "example": "For radius 3 cm: V = (4/3)π × 27 = 36π ≈ 113.1 cm³"
+    },
+    {
+      "id": "math_9",
+      "category": "Math",
+      "name": "Arithmetic Sequence",
+      "formula": "aₙ = a₁ + (n-1)d",
+      "description": "Finds the nth term of an arithmetic sequence with first term a₁ and common difference d.",
+      "example": "For sequence 2,5,8,11: a₁=2, d=3, so a₄ = 2+(4-1)×3 = 11"
+    },
+    {
+      "id": "math_10",
+      "category": "Math",
+      "name": "Geometric Sequence",
+      "formula": "aₙ = a₁ × r^(n-1)",
+      "description": "Finds the nth term of a geometric sequence with first term a₁ and common ratio r.",
+      "example": "For sequence 2,6,18,54: a₁=2, r=3, so a₄ = 2×3³ = 54"
+    },
+    {
+      "id": "physics_1",
+      "category": "Physics",
+      "name": "Newton's Second Law",
+      "formula": "F = ma",
+      "description": "Force equals mass times acceleration. Describes how objects accelerate when acted upon by a force.",
+      "example": "A 5 kg object with 10 m/s² acceleration experiences F = 5 × 10 = 50 N"
+    },
+    {
+      "id": "physics_2",
+      "category": "Physics",
+      "name": "Kinetic Energy",
+      "formula": "KE = (1/2)mv²",
+      "description": "The energy of a moving object is half its mass times the square of its velocity.",
+      "example": "A 2 kg object moving at 5 m/s: KE = 0.5 × 2 × 25 = 25 J"
+    },
+    {
+      "id": "physics_3",
+      "category": "Physics",
+      "name": "Potential Energy",
+      "formula": "PE = mgh",
+      "description": "Gravitational potential energy is mass times gravitational acceleration times height.",
+      "example": "A 10 kg object at 5 m height: PE = 10 × 9.8 × 5 = 490 J"
+    },
+    {
+      "id": "physics_4",
+      "category": "Physics",
+      "name": "Work",
+      "formula": "W = Fd cos(θ)",
+      "description": "Work is force times distance times cosine of angle between force and displacement.",
+      "example": "Force 50 N over 10 m in same direction: W = 50 × 10 × 1 = 500 J"
+    },
+    {
+      "id": "physics_5",
+      "category": "Physics",
+      "name": "Power",
+      "formula": "P = W/t or P = Fv",
+      "description": "Power is work done per unit time, or force times velocity.",
+      "example": "500 J of work in 10 seconds: P = 500/10 = 50 W"
+    },
+    {
+      "id": "physics_6",
+      "category": "Physics",
+      "name": "Velocity",
+      "formula": "v = d/t",
+      "description": "Velocity is displacement divided by time.",
+      "example": "100 m traveled in 10 seconds: v = 100/10 = 10 m/s"
+    },
+    {
+      "id": "physics_7",
+      "category": "Physics",
+      "name": "Acceleration",
+      "formula": "a = Δv/Δt or a = (v-u)/t",
+      "description": "Acceleration is the change in velocity over time.",
+      "example": "Speed change from 10 m/s to 20 m/s in 5 seconds: a = (20-10)/5 = 2 m/s²"
+    },
+    {
+      "id": "physics_8",
+      "category": "Physics",
+      "name": "Density",
+      "formula": "ρ = m/V",
+      "description": "Density is mass divided by volume.",
+      "example": "Mass 50 kg with volume 10 m³: ρ = 50/10 = 5 kg/m³"
+    },
+    {
+      "id": "physics_9",
+      "category": "Physics",
+      "name": "Pressure",
+      "formula": "P = F/A",
+      "description": "Pressure is force divided by area.",
+      "example": "Force 100 N over area 2 m²: P = 100/2 = 50 Pa"
+    },
+    {
+      "id": "physics_10",
+      "category": "Physics",
+      "name": "Ohm's Law",
+      "formula": "V = IR",
+      "description": "Voltage equals current times resistance in an electrical circuit.",
+      "example": "Current 5 A with resistance 10 Ω: V = 5 × 10 = 50 V"
+    },
+    {
+      "id": "biology_1",
+      "category": "Biology",
+      "name": "Hardy-Weinberg Equilibrium",
+      "formula": "p² + 2pq + q² = 1",
+      "description": "Describes genetic variation in a population at equilibrium where p and q are allele frequencies.",
+      "example": "If p=0.6 and q=0.4: (0.6)²+2(0.6)(0.4)+(0.4)² = 0.36+0.48+0.16 = 1"
+    },
+    {
+      "id": "biology_2",
+      "category": "Biology",
+      "name": "Allele Frequency",
+      "formula": "frequency = (number of alleles)/(total alleles)",
+      "description": "Calculates the proportion of a specific allele in a population.",
+      "example": "50 copies of allele A in 100 total alleles: frequency = 50/100 = 0.5"
+    },
+    {
+      "id": "biology_3",
+      "category": "Biology",
+      "name": "Population Growth Rate",
+      "formula": "λ = Nt+1 / Nt",
+      "description": "The ratio of population size in the next generation to the current generation.",
+      "example": "Population 100 in year 1, 110 in year 2: λ = 110/100 = 1.1"
+    },
+    {
+      "id": "biology_4",
+      "category": "Biology",
+      "name": "Exponential Growth",
+      "formula": "Nt = N₀e^(rt)",
+      "description": "Population size at time t with initial population N₀ and rate r.",
+      "example": "100 bacteria growing at rate 0.1 per hour for 2 hours: N = 100e^(0.2) ≈ 122"
+    },
+    {
+      "id": "biology_5",
+      "category": "Biology",
+      "name": "Q10 Temperature Coefficient",
+      "formula": "Q10 = (Rate₂ / Rate₁)^(10/(T₂-T₁))",
+      "description": "Measures how much a biological process changes with 10°C temperature increase.",
+      "example": "Reaction rate doubles every 10°C: Q10 = 2"
+    },
+    {
+      "id": "biology_6",
+      "category": "Biology",
+      "name": "Metabolic Rate",
+      "formula": "BMR = 370 × M^0.75",
+      "description": "Kleiber's law estimates basal metabolic rate from body mass M (in kg).",
+      "example": "For 70 kg human: BMR = 370 × (70)^0.75 ≈ 7700 kJ/day"
+    },
+    {
+      "id": "biology_7",
+      "category": "Biology",
+      "name": "Shannon Diversity Index",
+      "formula": "H = -Σ(pi × ln(pi))",
+      "description": "Measures biodiversity in an ecosystem, where pi is proportion of species i.",
+      "example": "Used to compare species diversity between different habitats"
+    },
+    {
+      "id": "biology_8",
+      "category": "Biology",
+      "name": "Enzyme Kinetics (Michaelis-Menten)",
+      "formula": "v = (Vmax × [S]) / (Km + [S])",
+      "description": "Relates reaction velocity to substrate concentration [S], Vmax, and Km.",
+      "example": "Used to model enzyme-catalyzed reaction rates"
+    },
+    {
+      "id": "biology_9",
+      "category": "Biology",
+      "name": "Osmotic Potential",
+      "formula": "Ψs = -iCRT",
+      "description": "Solute potential depends on solute concentration C, van't Hoff factor i, and temperature.",
+      "example": "Used in plant physiology to explain water movement"
+    },
+    {
+      "id": "biology_10",
+      "category": "Biology",
+      "name": "DNA Base Pairing",
+      "formula": "Chargaff's Rules: A=T and G=C",
+      "description": "In double-stranded DNA, adenine always pairs with thymine and guanine with cytosine.",
+      "example": "If DNA is 30% A, then it's 30% T, and 20% each of G and C"
+    }
+  ]
+}
