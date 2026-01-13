@@ -5,7 +5,6 @@ import 'package:project/core/services/local_storage_service.dart';
 import 'package:project/core/services/camera_service.dart';
 import 'package:project/data/repositories/formula_repository.dart';
 import 'package:project/data/repositories/ocr_repository.dart';
-import 'package:project/data/repositories/history_repository.dart';
 
 final getIt = GetIt.instance;
 
@@ -29,9 +28,6 @@ Future<void> setupDependencies() async {
       formulaDetector: getIt<FormulaDetector>(),
       storageService: getIt<LocalStorageService>(),
     ),
-  );
-  getIt.registerSingleton<HistoryRepository>(
-    HistoryRepository(storageService: getIt<LocalStorageService>()),
   );
 
   // Initialize repositories

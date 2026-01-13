@@ -111,7 +111,6 @@ class SettingsScreen extends StatelessWidget {
                   '2. Search: Use the search bar to find specific formulas.\n\n'
                   '3. Scan: Open the scanner to extract formulas from images.\n\n'
                   '4. Favorites: Save your favorite formulas for quick access.\n\n'
-                  '5. History: View your recent scans and searches.\n\n'
                   'All features work completely offline!'),
             ],
           ),
